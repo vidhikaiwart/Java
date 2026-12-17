@@ -1,4 +1,6 @@
-class conditional_statement {
+package basics;
+
+public class ConditionalStatements {
     public static void main(String[] args) {
         // Basic if-else: choose one of two branches.
         int number = 7;

@@ -1,4 +1,6 @@
-public class variable_datatype {
+package basics;
+
+public class VariablesAndDataTypes {
     public static void main(String[] args) {
         // Primitive data types
         byte b = 5;
